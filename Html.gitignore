@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# node / build
+node_modules/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# logs
+*.log
+EOF
